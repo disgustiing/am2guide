@@ -11,7 +11,7 @@ import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.relauncher.Side;
 
 /** AM2 Guide — русская выжимка гайда по Ars Magica 2, открывается прямо в игре по клавише. */
-@Mod(modid = AM2Guide.MODID, name = "AM2 Guide", version = "1.0.0", acceptedMinecraftVersions = "[1.7.10]")
+@Mod(modid = AM2Guide.MODID, name = "AM2 Guide", version = "1.0.1", acceptedMinecraftVersions = "[1.7.10]")
 public class AM2Guide {
 
     public static final String MODID = "am2guide";

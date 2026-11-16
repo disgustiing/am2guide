@@ -3,7 +3,7 @@
     "modid": "am2guide",
     "name": "AM2 Guide",
     "description": "Русский гайд по Ars Magica 2 прямо в игре: клавиша O открывает внутриигровую книгу-гайд. Только для клиента.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "mcversion": "1.7.10",
     "authorList": ["You"],
     "useDependencyInformation": false

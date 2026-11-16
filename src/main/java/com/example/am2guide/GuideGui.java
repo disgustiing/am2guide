@@ -50,6 +50,7 @@ public class GuideGui extends GuiScreen {
         if (sourceLines == null) {
             sourceLines = loadSource();
         }
+        layout();
         rebuild();
     }
 
@@ -182,7 +183,7 @@ public class GuideGui extends GuiScreen {
     /** Пересобирает развёрнутые строки под текущую ширину области. */
     private void rebuild() {
         this.lines.clear();
-        int wrapWidth = this.scrollAreaW - 4;
+        int wrapWidth = Math.max(40, this.scrollAreaW - 4);
         for (String raw : sourceLines) {
             if (raw.trim()
                 .isEmpty()) {
